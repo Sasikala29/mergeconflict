@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 gyghjbhgdfses
+=======
+gfrtt dfses
+>>>>>>> feature1
