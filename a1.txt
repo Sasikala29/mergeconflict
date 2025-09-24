@@ -1,1 +1,5 @@
+mfff<<<<<<< HEAD
 ftsrtafsgy sasi 
+=======
+hghghg sasi 
+>>>>>>> feature2
